@@ -1,26 +1,64 @@
 # Smart Calculator + Expense Tracker (CLI)
+A console-based Java application that combines a smart calculator with an expense tracking system.
+This project demonstrates the use of Java fundamentals like file handling, collections, and modular programming in a practical real-world utility application.
 
-##  Features
-- Basic Calculator (Add, Subtract, Multiply, Divide)
-- Scientific Calculator (sin, cos, tan, conversions)
-- Expense Tracking with Categories
-- History Storage using File Handling
-- Clear History Option
-- Total Spending by Category (using HashMap)
+## Features:
+=> Calculator Functions
+-> Addition
+-> Subtraction
+-> Multiplication
+-> Division
+=> Scientific calculations:
+-> sin()
+-> cos()
+-> tan()
+=> Conversions:
+-> Polar To Rectangular
+-> Rectangular To Polar
 
-##  Tech Used
-- Java
-- File Handling
-- HashMap
-- CLI (Console-based UI)
+## Expense Tracker:
+-> Add expenses with categories
+-> Track spending history
+-> Store records using file handling
+-> View total spending by category
+-> Clear expense history
 
-##  Future Improvements
-- GUI version (Java Swing / JavaFX)
-- Database integration
-- Charts for expense analysis
+## Data Management:
+-> Persistent history storage
+-> File-based record management
+-> Category-wise expense summary using HashMap
 
-## ▶ How to Run
+## Tech Stack:
+-> Java
+-> File Handling
+-> HashMap
+-> CLI (Console-Based Interface)
 
-```bash
-javac Calculator.java
-java Calculator
+## Project Structure:
+Calculator.java
+history.txt
+expenses.txt
+
+## How to Run:
+1. Clone the Repository
+   git clone <your-repository-link>
+2. Navigate to Project Folder
+   cd smart-calculator-expense-tracker
+3. Compile the Program
+   javac Calculator.java
+4. Run the Application
+   java Calculator
+
+## Future Improvements:
+-> GUI version using Java Swing / JavaFX
+-> Database integration (MySQL/SQLite)
+-> Expense analysis charts
+-> Export reports as PDF/CSV
+-> Authentication system
+
+## Contributing:
+Contributions and suggestions are welcome.
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Open a Pull Request
