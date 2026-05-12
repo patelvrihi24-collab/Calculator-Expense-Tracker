@@ -3,41 +3,43 @@ A console-based Java application that combines a smart calculator with an expens
 This project demonstrates the use of Java fundamentals like file handling, collections, and modular programming in a practical real-world utility application.
 
 ## Features:
-=> Calculator Functions
--> Addition
--> Subtraction
--> Multiplication
--> Division
-=> Scientific calculations:
--> sin()
--> cos()
--> tan()
-=> Conversions:
--> Polar To Rectangular
--> Rectangular To Polar
+### Calculator Functions
+- Addition
+- Subtraction
+- Multiplication
+- Division
+### Scientific calculations:
+- sin()
+- cos()
+- tan()
+### Conversions:
+- Polar To Rectangular
+- Rectangular To Polar
 
 ## Expense Tracker:
--> Add expenses with categories
--> Track spending history
--> Store records using file handling
--> View total spending by category
--> Clear expense history
+- Add expenses with categories
+- Track spending history
+- Store records using file handling
+- View total spending by category
+- Clear expense history
 
 ## Data Management:
--> Persistent history storage
--> File-based record management
--> Category-wise expense summary using HashMap
+- Persistent history storage
+-  File-based record management
+- Category-wise expense summary using HashMap
 
 ## Tech Stack:
--> Java
--> File Handling
--> HashMap
--> CLI (Console-Based Interface)
+- Java
+- File Handling
+- HashMap
+- CLI (Console-Based Interface)
 
 ## Project Structure:
+```
 Calculator.java
 history.txt
 expenses.txt
+```
 
 ## How to Run:
 1. Clone the Repository
@@ -50,11 +52,11 @@ expenses.txt
    java Calculator
 
 ## Future Improvements:
--> GUI version using Java Swing / JavaFX
--> Database integration (MySQL/SQLite)
--> Expense analysis charts
--> Export reports as PDF/CSV
--> Authentication system
+- GUI version using Java Swing / JavaFX
+- Database integration (MySQL/SQLite)
+- Expense analysis charts
+- Export reports as PDF/CSV
+- Authentication system
 
 ## Contributing:
 Contributions and suggestions are welcome.
